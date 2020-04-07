@@ -1,6 +1,6 @@
 
 
-Using the App:
+**Using the App**
 
 Your location is set the first time you run the app. If it isn't set properly, you can set it via the options screen. You can enter your location manually (latitude and longitude) or look it up by zip code.
 
@@ -15,12 +15,12 @@ When it is time to go outside and view satellites, you can switch to 'Real Time'
 You can turn on constellations and star information from the options screen. Once you have done that, you can tap on a constellation's name to see its information, or tap on a red star to see its information.
 
 
-Recording Your Sightings:
+**Recording Your Sightings**
 
 The 'My Sightings' screen (via the options screen) shows you how many sightings and how many different satellites you've seen. Be sure to record your sightings each time you see a satellite by tapping the 'I See It' button which is located on the Satellite Info screen. You get into the satellite info screen by tapping on the satellite's name in the main view.
 
 
-Successful Sighting:
+**Successful Sighting**
 
 Persistence is the key to success when trying to spot satellites. Many factors influence whether a given satellite is visible at a given time.
 
@@ -29,4 +29,4 @@ It is essential to choose an evening with clear sky and no moon. It is also esse
 Satellite waching can be a lot of fun, and is a great family activity. There are many online resources. You can start with http://en.wikipedia.org/wiki/Satellite_watching.
 
 
-Contact: SatelliteWatcherApp@gmail.com
+**Contact: SatelliteWatcherApp@gmail.com**

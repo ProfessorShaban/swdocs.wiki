@@ -29,4 +29,9 @@ It is essential to choose an evening with clear sky and no moon. It is also esse
 Satellite waching can be a lot of fun, and is a great family activity. There are many online resources. You can start with http://en.wikipedia.org/wiki/Satellite_watching.
 
 
+**Privacy Policy**
+
+This app transmits anonymous usage information. It does not collect or transmit any information that could identify you personally.
+
+
 **Contact: SatelliteWatcherApp@gmail.com**
